@@ -17,17 +17,12 @@ Footer can be changed in line 106.
 `$img = [System.Drawing.Image]::Fromfile('C:\Windows\Temp\GUI-DropDown\footer.png')`
 
 To change items in dropdown, change from line 67 to 72.
-`[void] $ddownService.Items.Add('I want a MacBook Pro')
-
-[void] $ddownService.Items.Add('I want a Yoga')
-
-[void] $ddownService.Items.Add('I want an iPad Pro')
-
-[void] $ddownService.Items.Add('I want Jarvis')
-
-[void] $ddownService.Items.Add('I give a damn')
-
-[void] $ddownService.Items.Add('I want as my manager')`
+`[void] $ddownService.Items.Add('I want a MacBook Pro')`
+`[void] $ddownService.Items.Add('I want a Yoga')`
+`[void] $ddownService.Items.Add('I want an iPad Pro')`
+`[void] $ddownService.Items.Add('I want Jarvis')`
+`[void] $ddownService.Items.Add('I give a damn')`
+`[void] $ddownService.Items.Add('I want as my manager')`
 
 
 
