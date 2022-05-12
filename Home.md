@@ -7,16 +7,14 @@ $imgPersona = [System.Drawing.Image]::Fromfile('C:\Windows\Temp\GUI-DropDown\bor
 
 ![](https://github.com/laeeqhumam/WinGUI-DropDown/blob/main/Screenshot-demo.gif)
 
-The front banner image can be changed to suit your company standards. 
-![](https://github.com/laeeqhumam/WinGUI-DropDown/blob/main/Screenshot1.png)
+Output example:
+![](https://github.com/laeeqhumam/WinGUI-DropDown/blob/main/Screenshot-Output.png)
 
+The front banner image can be changed to suit your company standards. 
 Users can select the item from the dropdown.
-![](https://github.com/laeeqhumam/WinGUI-DropDown/blob/main/Screenshot2.png)
 
 Footer can be changed in line 106.
 `$img = [System.Drawing.Image]::Fromfile('C:\Windows\Temp\GUI-DropDown\footer.png')`
-
-To change items in dropdown, change from line 67 to 72.
 `[void] $ddownService.Items.Add('I want a MacBook Pro')`
 `[void] $ddownService.Items.Add('I want a Yoga')`
 `[void] $ddownService.Items.Add('I want an iPad Pro')`
