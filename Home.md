@@ -1,6 +1,6 @@
 ## Welcome to the WinGUI-DropDown wiki!
 A beautiful dropdown for Windows 11 that can show options to users and get input & automate actions based on the options selected.
-The example has a gif that gives an aura to your popup window. Inspiration from .
+The example has a gif that gives an aura to your popup window. Inspiration from [here](https://docs.microsoft.com/en-us/powershell/scripting/samples/).
 
 If you wish to keep it static, just change the related file here:
 
